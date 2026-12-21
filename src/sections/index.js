@@ -1,0 +1,8 @@
+export { default as Header } from '../components/Header'
+export { default as Hero } from '../components/Hero'
+export { default as Services } from '../components/Services'
+export { default as Training } from '../components/Training'
+export { default as About } from '../components/About'
+export { default as News } from '../components/News'
+export { default as Contact } from '../components/Contact'
+export { default as Footer } from '../components/Footer'
