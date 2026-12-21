@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import logo from '../assets/logo.png'
 
 const navLinks = [
   { label: 'Inicio', href: '#inicio' },
@@ -46,22 +47,20 @@ function Header() {
           : 'bg-transparent'
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-6 lg:px-8">
         <a
           href="#inicio"
           onClick={(e) => handleNav(e, '#inicio')}
-          className="group flex items-center gap-3"
+          className="group flex items-center"
           aria-label="Ir al inicio"
         >
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan/15 ring-1 ring-cyan/30 transition-colors duration-300 group-hover:bg-cyan/25">
-            <svg viewBox="0 0 24 24" className="h-5 w-5 text-cyan" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4m0-6h18" />
-            </svg>
-          </div>
-          <div className="leading-tight">
-            <p className="text-base font-bold tracking-wide text-white">Joven Club</p>
-            <p className="text-[11px] font-medium tracking-[0.18em] text-cyan/90 uppercase">Computación y Electrónica</p>
-          </div>
+          <span className="flex h-10 items-center rounded-xl bg-white/95 px-2.5 ring-1 ring-white/20 transition-colors duration-300 group-hover:bg-white">
+            <img
+              src={logo}
+              alt="Joven Club"
+              className="h-8 w-auto max-w-[8rem] object-contain"
+            />
+          </span>
         </a>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Navegación principal">
@@ -70,18 +69,11 @@ function Header() {
               key={link.href}
               href={link.href}
               onClick={(e) => handleNav(e, link.href)}
-              className="rounded-lg px-4 py-2 text-sm font-medium text-white/80 transition-colors duration-200 hover:bg-white/5 hover:text-white"
+              className="rounded-lg px-3.5 py-2 text-sm font-medium text-white/80 transition-colors duration-200 hover:bg-white/5 hover:text-white"
             >
               {link.label}
             </a>
           ))}
-          <a
-            href="#contacto"
-            onClick={(e) => handleNav(e, '#contacto')}
-            className="ml-4 inline-flex items-center rounded-lg bg-cyan px-5 py-2.5 text-sm font-semibold text-navy transition-all duration-200 hover:bg-[#3fd0ef] hover:shadow-lg hover:shadow-cyan/20"
-          >
-            Contáctanos
-          </a>
         </nav>
 
         <button
@@ -108,13 +100,13 @@ function Header() {
           open ? 'max-h-96' : 'max-h-0 border-transparent'
         }`}
       >
-        <nav className="mx-auto flex max-w-7xl flex-col px-5 py-4 sm:px-6" aria-label="Navegación móvil">
+        <nav className="mx-auto flex max-w-7xl flex-col px-5 py-3 sm:px-6" aria-label="Navegación móvil">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={(e) => handleNav(e, link.href)}
-              className="rounded-lg px-3 py-3 text-sm font-medium text-white/85 transition hover:bg-white/5 hover:text-white"
+              className="rounded-lg px-3 py-2.5 text-sm font-medium text-white/85 transition hover:bg-white/5 hover:text-white"
             >
               {link.label}
             </a>

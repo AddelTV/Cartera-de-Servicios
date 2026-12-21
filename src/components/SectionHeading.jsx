@@ -10,11 +10,11 @@ function SectionHeading({ eyebrow, title, description, align = 'left', light = f
           {eyebrow}
         </p>
       )}
-      <h2 className={`mt-4 text-3xl font-bold leading-tight tracking-tight sm:text-4xl ${light ? 'text-white' : 'text-navy'}`}>
+      <h2 className={`mt-3 text-3xl font-bold leading-tight tracking-tight sm:text-4xl ${light ? 'text-white' : 'text-navy'}`}>
         {title}
       </h2>
       {description && (
-        <p className={`mt-5 text-base leading-7 sm:text-lg sm:leading-8 ${light ? 'text-white/65' : 'text-slate-600'}`}>
+        <p className={`mt-3 text-base leading-6 sm:text-lg sm:leading-7 ${light ? 'text-white/65' : 'text-slate-600'}`}>
           {description}
         </p>
       )}
